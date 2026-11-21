@@ -9,6 +9,6 @@
 </p>
 
 <p align="center">
-Make Your Apps Self-Healing 🦚
+Open Source LLM Gateway 🦚
 </p>
 
